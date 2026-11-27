@@ -14,8 +14,6 @@ export type PageView =
   | "vr"
   | "hardware"
   | "watch"
-  | "series"
-  | "reelsdrama"
   | "radio"
   | "amv"
   | "games"

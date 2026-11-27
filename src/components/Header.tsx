@@ -40,8 +40,7 @@ import {
   Mic,
   BookA,
   Flame,
-  Smartphone,
-  PlaySquare
+  Smartphone
 } from "lucide-react";
 
 interface HeaderProps {
@@ -112,8 +111,6 @@ export const Header: React.FC<HeaderProps> = ({
     { id: "dictionary", labelKey: "dictionary", icon: <BookA className="w-4 h-4 text-emerald-400" /> },
     { id: "media", labelKey: "media", icon: <Tv2 className="w-4 h-4" /> },
     { id: "watch", labelKey: "watch", icon: <Tv className="w-4 h-4" /> },
-    { id: "series", labelKey: "series", icon: <Film className="w-4 h-4 text-amber-400" /> },
-    { id: "reelsdrama", labelKey: "reelsdrama", icon: <PlaySquare className="w-4 h-4 text-pink-400" /> },
     { id: "exclusiveanimes", labelKey: "exclusiveanimes", icon: <Tv className="w-4 h-4 text-rose-400" /> },
     { id: "radio", labelKey: "radio", icon: <Radio className="w-4 h-4" /> },
     { id: "amv", labelKey: "amv", icon: <Sparkles className="w-4 h-4 text-rose-500" /> },

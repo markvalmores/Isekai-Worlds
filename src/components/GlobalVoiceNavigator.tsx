@@ -78,13 +78,6 @@ export const GlobalVoiceNavigator: React.FC<GlobalVoiceNavigatorProps> = ({
     cinema: "cinemax",
     exclusive: "exclusivepage",
     "exclusive page": "exclusivepage",
-    series: "series",
-    shows: "series",
-    novahd: "series",
-    nova: "series",
-    reels: "reelsdrama",
-    drama: "reelsdrama",
-    mewatch: "reelsdrama",
     history: "history",
     logs: "history"
   };

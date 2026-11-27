@@ -226,24 +226,6 @@ export function CommandPaletteModal({
       action: () => { setCurrentPage("watch"); onClose(); }
     },
     {
-      id: "nav-series",
-      category: "Navigation",
-      label: "Go to Series (NovaHD)",
-      description: "Watch trending TV shows and series with popup ad blocking",
-      icon: <Tv className="w-4 h-4 text-amber-400" />,
-      keywords: ["series", "shows", "novahd", "nova", "tv", "episodes", "stream"],
-      action: () => { setCurrentPage("series"); onClose(); }
-    },
-    {
-      id: "nav-reelsdrama",
-      category: "Navigation",
-      label: "Go to Reels Drama (mewatch)",
-      description: "Stream hit Asian dramas, short-form reels, and Mediacorp series",
-      icon: <Film className="w-4 h-4 text-pink-400" />,
-      keywords: ["reels", "drama", "mewatch", "reels drama", "shows", "series", "mediacorp"],
-      action: () => { setCurrentPage("reelsdrama"); onClose(); }
-    },
-    {
       id: "nav-radio",
       category: "Navigation",
       label: "Go to Radio Gaga J-Pop Broadcast",

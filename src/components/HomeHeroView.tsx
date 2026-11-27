@@ -8,7 +8,6 @@ import {
   Trophy,
   Image as ImageIcon,
   Film,
-  Tv,
   Tv2,
   Eye,
   Cpu,
@@ -21,8 +20,7 @@ import {
   Globe,
   Radio,
   Clock,
-  Smartphone,
-  PlaySquare
+  Smartphone
 } from "lucide-react";
 
 interface HomeHeroViewProps {
@@ -64,22 +62,6 @@ export const HomeHeroView: React.FC<HomeHeroViewProps> = ({
       icon: <Film className="w-6 h-6 text-rose-400" />,
       badge: "UPDATED",
       bgGradient: "from-purple-600/30 to-red-600/30",
-    },
-    {
-      id: "series" as PageView,
-      title: "Series & TV Shows",
-      desc: "NovaHD series multiverse with built-in adblock shield",
-      icon: <Tv className="w-6 h-6 text-amber-400" />,
-      badge: "NOVAHD",
-      bgGradient: "from-amber-600/30 to-yellow-600/30",
-    },
-    {
-      id: "reelsdrama" as PageView,
-      title: "Reels Drama Hub",
-      desc: "mewatch trending short-form drama, Asian series & originals",
-      icon: <PlaySquare className="w-6 h-6 text-pink-400" />,
-      badge: "MEWATCH",
-      bgGradient: "from-pink-600/30 to-rose-600/30",
     },
     {
       id: "media" as PageView,
